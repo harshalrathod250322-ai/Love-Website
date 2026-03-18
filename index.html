@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Love Story 💗</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  color: #fff;
+  text-align: center;
+}
+
+/* LOGIN PAGE */
+#loginPage {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.login-box {
+  background: rgba(255,255,255,0.15);
+  padding: 40px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.login-box h2 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 2.5rem;
+}
+
+input {
+  padding: 12px;
+  border-radius: 25px;
+  border: none;
+  margin-top: 15px;
+  width: 220px;
+  text-align: center;
+}
+
+button {
+  margin-top: 15px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  background: #ff4b5c;
+  color: white;
+  cursor: pointer;
+}
+
+/* MAIN SITE */
+#mainSite {
+  display: none;
+}
+
+h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 3.5rem;
+}
+
+.section {
+  padding: 50px 20px;
+}
+
+.photos img {
+  width: 220px;
+  height: 220px;
+  border-radius: 20px;
+  margin: 10px;
+}
+
+.hidden-message {
+  display: none;
+  margin-top: 30px;
+  font-size: 1.3rem;
+}
+
+.floating-heart {
+  position: fixed;
+  bottom: -50px;
+  z-index: 9999;
+  pointer-events: none;
+  animation: floatUp linear forwards;
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(0); opacity: 1; }
+  100% { transform: translateY(-100vh); opacity: 0; }
+}
+
+.firework {
+  position: fixed;
+  width: 5px;
+  height: 5px;
+  background: white;
+  border-radius: 50%;
+  animation: explode 1s forwards;
+}
+
+@keyframes explode {
+  from { transform: scale(1); opacity: 1; }
+  to { transform: scale(20); opacity: 0; }
+}
+
+/* SHAKE ANIMATION */
+@keyframes shake {
+  0% { transform: translateX(0); }
+  20% { transform: translateX(-8px); }
+  40% { transform: translateX(8px); }
+  60% { transform: translateX(-8px); }
+  80% { transform: translateX(8px); }
+  100% { transform: translateX(0); }
+}
+
+.shake {
+  animation: shake 0.5s;
+}
+</style>
+</head>
+
+<body>
+
+<!-- LOGIN PAGE -->
+<div id="loginPage">
+  <div class="login-box">
+    <h2>Only For Mine Love ❤️</h2>
+    <input type="text" id="username" placeholder="Enter Your Nick Name ❤️">
+    <br>
+    <input type="password" id="password" placeholder="Enter Your Special Date 💖">
+    <br>
+    <button onclick="login()">Unlock Suprise 💌</button>
+  </div>
+</div>
+
+<!-- MAIN WEBSITE -->
+<div id="mainSite">
+
+<h1>Happy 8 Month Shadiship Anniversary My Wifey Ji 💗</h1>
+
+<div class="section">
+  <h2>Our Beautiful Memories 😊📸</h2>
+  <div class="photos">
+    <img src="photo1.jpeg">
+    <img src="photo2.jpeg">
+    <img src="photo3.jpeg">
+    <img src="photo4.jpeg">
+    <img src="photo5.jpeg">
+  </div>
+</div>
+
+<div class="section">
+  <button id="btn">Click Me ❤️</button>
+
+  <div class="hidden-message" id="message">
+    Wifey Ji you are the best gift from the god become my favourite person 😍. Love uhh Soo Much Mera Bacha 😘💕.<br>
+     I will give my every efforts to make smile on your face mera bacha 😊💞. Ek din ese hi sare efforts dal kr aapko m apna bna lunga shadi kr k mera bacha 😘.<br> Is raste m kbhi hath mt chodna aur kbhi piche mt hatna mera bacha 🥺. 
+
+            <br>
+
+            Na jaane kaise itna pyaar ho gaya🥰<br> 
+            Apse milke sab kuch badal sa gaya 💗<br>
+            Ab toh bas ek hi dua hai Bhagwan se 🫶<br>
+            Har janam m bas aap hi mera ho. 😘<br>
+
+            From the moment you came into my life, everything became very very more beautiful. 💖<br><br>
+
+            I promise to stay with you always, support you, and love uhh forever mera bacha. ❤️<br><br>
+            Bacha m aapke sath hu na to bilkul apn family ko mna lenge tension ki kya h bat jb aapke hubby ji aapke sath 😊❤️<br>
+            I promise mera bacha i will never break your trust 🤝💞.
+            Once again a very very Happy 243 Days Shadiship Anniversary My Cutest  Wifey Ji 💞🤩<br>
+            Love Uhh More Than Infinity My Wifey Ji 💗😍
+
+
+  </div>
+</div>
+
+</div>
+
+<audio id="music" src="song.mp3"></audio>
+
+<script>
+
+function login() {
+  let user = document.getElementById("username").value.toLowerCase();
+  let pass = document.getElementById("password").value;
+  let box = document.querySelector(".login-box");
+
+  if ((user === "anshal" && pass === "20-07-2025") || user === "hername") {
+    document.getElementById("loginPage").style.display = "none";
+    document.getElementById("mainSite").style.display = "block";
+  } else {
+
+    box.classList.remove("shake"); // reset
+    void box.offsetWidth; // trick to restart animation
+    box.classList.add("shake");
+
+    alert("Enter Correct details if your harshu's Wifey Ji 🫥🫥");
+  }
+}
+
+// main button
+
+document.getElementById("btn").addEventListener("click", function() {
+
+  document.getElementById("message").style.display = "block";
+  document.getElementById("music").play();
+
+  // hearts
+  for (let i = 0; i < 40; i++) {
+    let heart = document.createElement("div");
+    heart.innerHTML = ["💗","😘","💖","😍"][Math.floor(Math.random()*4)];
+    heart.className = "floating-heart";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (Math.random() * 20 + 20) + "px";
+    heart.style.animationDuration = (Math.random() * 3 + 2) + "s";
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 5000);
+  }
+
+  // fireworks
+  for (let i = 0; i < 15; i++) {
+    let fire = document.createElement("div");
+    fire.className = "firework";
+    fire.style.left = Math.random() * 100 + "vw";
+    fire.style.top = Math.random() * 100 + "vh";
+    document.body.appendChild(fire);
+    setTimeout(() => fire.remove(), 1000);
+  }
+
+});
+
+</script>
+
+</body>
+</html>
